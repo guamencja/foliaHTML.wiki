@@ -1,4 +1,4 @@
-W foliaHTML istnieje tag <naSrodku> który pozycjonuje tekst na środku - nazywa się on <naSrodku>
+W foliaHTML istnieje tag <naSrodku> który pozycjonuje tekst na środku - nazywa się on `<naSrodku>`
 
 Użycie:
 ```html
